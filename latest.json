@@ -1,6 +1,7 @@
 {
-  "build": 6,
-  "url": "https://shinwb.github.io/flashlight-hide-ota/bundles/6.zip",
-  "checksum": "ccff82710b974f1284650bc36de68e67efe51bea3d086020dd0dfcfb8bd7b8a9",
-  "date": "2026-12-29T05:59:48.955Z"
+  "build": 7,
+  "url": "https://shinwb.github.io/flashlight-hide-ota/bundles/7.zip",
+  "checksum": "3358621c7ed85730a213efbcaf0b704950c57b81ddeec95bfef00767113863eb",
+  "date": "2026-12-29T22:15:23.315Z",
+  "sig": "IDs3o3CX2U/sULjwy0x5a8mEURRfPTw1Uz1b8eYVIs3mJCmnvKJPE+OPG+Vwv2EF/fyCWmikEKxnqr04swy5aQ=="
 }
